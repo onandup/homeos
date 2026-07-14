@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.pyd
+.coverage
+htmlcov/
+apps/api/homeos.db
+apps/api/.env
+node_modules/
+.next/
+dist/
