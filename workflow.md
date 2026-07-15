@@ -12,7 +12,7 @@
 - made datetime persistence explicitly UTC-aware for SQLite-backed development
 - refined the deterministic briefing service for local-day handling and traceable outputs
 - added isolated test fixtures and scenario coverage for core briefing logic and API flow
-- documented product intent, architecture, and the deterministic-first ADR
+- documented product intent, architecture, and the ADR set for knowledge architecture and deterministic-first reasoning
 
 ## AI Tools Used
 
